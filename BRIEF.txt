@@ -1,0 +1,24 @@
+What I built
+- A small Python script `analyze_merch.py` that reads reviews, returns, and sales.
+- It mixes the three datasets and lists the top problems and simple actions.
+
+How it works
+- Reads CSVs: `sde2_reviews.csv`, `sde2_returns.csv`, `sde2_sales.csv`.
+- Reads product names from `sde2_merchtech_dataset.txt` (JSON inside).
+- Finds low ratings, common negative words in reviews, top return reason, refund rate, and last week GMV change.
+- Suggests simple actions based on the issues (e.g., fix packaging, improve description).
+
+What it outputs
+- `output/issues_summary.csv`: one row per ASIN with metrics, issues, and actions.
+- `output/report.txt`: short readable summary.
+
+Why this helps GMV
+- Shows the biggest reasons for bad reviews and returns.
+- Gives quick actions so teams know what to fix first.
+
+How to run
+- `python3 analyze_merch.py`
+
+Notes
+- Pure standard library, no extra installs.
+- You can change file names at the top of the script if needed.
